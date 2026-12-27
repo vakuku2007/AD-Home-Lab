@@ -34,12 +34,10 @@ A hands-on Active Directory lab built in **Oracle VirtualBox** to practice Windo
   * *Note: Uses a placeholder lab password (`Password1`) strictly for this isolated local environment.*
 
 ---
-
 ## Troubleshooting & Fixes
 
 * **Corrupted ISO Download:** Resolved a Windows installation failure caused by a corrupted ISO by re-downloading the image reliably via PowerShell `curl.exe`.
-* **VM Performance Lag:** Fixed severe UI sluggishness inside VirtualBox by increasing CPU allocation from 1 core to **4 vCPUs** and installing Guest Additions on `DC`.
-* **Security Posture:** Kept Windows **Core Isolation (Memory Integrity)** enabled on the host system rather than disabling kernel protections.
+* **Memory Integrity & VM Performance:** Turned off Windows **Core Isolation (Memory Integrity)** on the host to reduce virtualization overhead and improve VM performance for this lab, while keeping **Local Security Authority (LSA) protection** and the **Microsoft Vulnerable Driver Blocklist** enabled.
 
 ---
 
