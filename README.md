@@ -36,7 +36,7 @@ A hands-on Active Directory lab built in **Oracle VirtualBox** to practice Windo
 ---
 ## Troubleshooting & Fixes
 
-* **Corrupted ISO Download:** Resolved a Windows installation failure caused by a corrupted ISO by re-downloading the image reliably via PowerShell `curl.exe`.
+* **Corrupted ISO Download:** After repeated corrupted downloads through Firefox, bypassed the browser's download manager and re-downloaded the Windows Server ISO directly using native `curl.exe` in PowerShell, which completed cleanly without interruption.
 * **Memory Integrity & VM Performance:** Turned off Windows **Core Isolation (Memory Integrity)** on the host to reduce virtualization overhead and improve VM performance for this lab, while keeping **Local Security Authority (LSA) protection** and the **Microsoft Vulnerable Driver Blocklist** enabled.
 
 ---
