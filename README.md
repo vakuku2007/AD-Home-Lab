@@ -5,7 +5,9 @@ A hands-on Active Directory lab built in **Oracle VirtualBox** to practice Windo
 ---
 
 ## Lab Architecture
+## Network Topology
 
+![Active Directory Home Lab Network Topology](network-topology/network-topology.png)
 | Machine | OS | Role | Specs | Network Adapters | IP Address | DNS Server |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **DC** (`WIN-46I03NS060A`) | Windows Server 2025 (Build `10.0.26100.32230`) | Domain Controller (AD DS, DNS, DHCP, RRAS/NAT) | 8 GB RAM, 4 vCPU, 50 GB Disk | NAT (`_External_`) + Internal (`intnet` / `_Internal_`) | `172.16.0.1` / `255.255.255.0` (Internal) | `127.0.0.1` / `::1` |
