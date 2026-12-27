@@ -5,6 +5,7 @@ A hands-on Active Directory lab built in **Oracle VirtualBox** to practice Windo
 ---
 
 ## Lab Architecture
+
 ## Network Topology
 
 ![Active Directory Home Lab Network Topology](network-topology/network-topology.png)
